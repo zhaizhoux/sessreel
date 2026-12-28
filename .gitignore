@@ -1,0 +1,7 @@
+/sessreel
+*.exe
+*.test
+*.out
+*.html
+.env
+.DS_Store
